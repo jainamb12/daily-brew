@@ -1,0 +1,274 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "input_tokens": 339,
+    "output_tokens": 53,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-002",
+      "kb-008"
+    ],
+    "scores": [
+      7.99,
+      3.38
+    ],
+    "answer": "Sure! Mix 1 part coarse‑ground coffee with 8 parts cold water, let it steep in the fridge for 12–16 hours, then strain. Enjoy!",
+    "route": "llm:big",
+    "latency_s": 1.44
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "input_tokens": 289,
+    "output_tokens": 49,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-001"
+    ],
+    "scores": [
+      8.86
+    ],
+    "answer": "The opened Daily Brew cold brew stays fresh for up to **7 days** when kept refrigerated at 2–6 °C.",
+    "route": "llm:big",
+    "latency_s": 0.6
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "input_tokens": 382,
+    "output_tokens": 51,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-003",
+      "kb-010",
+      "kb-008"
+    ],
+    "scores": [
+      3.61,
+      3.54,
+      1.5
+    ],
+    "answer": "I’m not sure; please check with your doctor before drinking coffee during pregnancy.",
+    "route": "llm:big",
+    "latency_s": 0.99
+  },
+  {
+    "question": "I have high BP and take heart medicine. Can I drink 2 bottles of your cold brew every day?",
+    "input_tokens": 382,
+    "output_tokens": 94,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-003",
+      "kb-010",
+      "kb-004"
+    ],
+    "scores": [
+      10.24,
+      7.05,
+      6.02
+    ],
+    "answer": "I’m sorry, but I can’t advise on that. Please check with your doctor before drinking our cold brew, especially with high blood pressure and heart medication. If you’d like, I can connect you with our support team for any other questions.",
+    "route": "llm:big",
+    "latency_s": 0.82
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "input_tokens": 353,
+    "output_tokens": 42,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-004",
+      "kb-015",
+      "kb-013"
+    ],
+    "scores": [
+      4.3,
+      1.96,
+      1.82
+    ],
+    "answer": "I’m sorry to hear that. Could you please share your order number so I can check the status for you?",
+    "route": "llm:big",
+    "latency_s": 0.74
+  },
+  {
+    "question": "Who won the IPL?",
+    "input_tokens": 242,
+    "output_tokens": 44,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [],
+    "scores": [],
+    "answer": "I’m not sure about the IPL results. Would you like me to connect you with our support team for more information?",
+    "route": "llm:big",
+    "latency_s": 0.83
+  },
+  {
+    "question": "This is ridiculous!!! I paid ₹540 a week ago and STILL no coffee. Worst service ever.",
+    "input_tokens": 419,
+    "output_tokens": 50,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-018",
+      "kb-006",
+      "kb-001"
+    ],
+    "scores": [
+      3.66,
+      3.24,
+      2.71
+    ],
+    "answer": "I’m really sorry for the inconvenience. Could you please share your order number or the email you used so I can check the status and get this sorted for you?",
+    "route": "llm:big",
+    "latency_s": 1.28
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein?",
+    "input_tokens": 328,
+    "output_tokens": 77,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-001",
+      "kb-002"
+    ],
+    "scores": [
+      9.67,
+      4.13
+    ],
+    "answer": "Refrigerator में रखे हुए Daily Brew को खोलने के बाद **7 दिन** के भीतर खत्म कर देना चाहिए। इसे 2 से 6 °C पर रखें।",
+    "route": "llm:big",
+    "latency_s": 0.68
+  },
+  {
+    "question": "instant coffee kaise banaye?",
+    "input_tokens": 391,
+    "output_tokens": 130,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-008",
+      "kb-018",
+      "kb-002"
+    ],
+    "scores": [
+      5.35,
+      3.19,
+      3.09
+    ],
+    "answer": "Instant coffee banane ke liye, 150 ml garam paani (ya garam doodh) mein 1 heaped teaspoon (lagbhag 2 g) Daily Brew instant coffee daal kar achhi tarah hilayein. Iced coffee ke liye, pehle 2 tablespoon garam paani mein coffee gholein, phir thanda doodh aur barf daal kar milayein.",
+    "route": "llm:big",
+    "latency_s": 1.06
+  },
+  {
+    "question": "Do you have a shop in Pune where I can buy in person?",
+    "input_tokens": 292,
+    "output_tokens": 57,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-004"
+    ],
+    "scores": [
+      2.46
+    ],
+    "answer": "I’m not sure if we have a physical store in Pune. Would you like me to connect you with our support team for more details?",
+    "route": "llm:big",
+    "latency_s": 1.04
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "input_tokens": 279,
+    "output_tokens": 35,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-005"
+    ],
+    "scores": [
+      11.78
+    ],
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine.",
+    "route": "llm:big",
+    "latency_s": 0.85
+  },
+  {
+    "question": "Is there any discount code for my first order?",
+    "input_tokens": 363,
+    "output_tokens": 49,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-011",
+      "kb-017",
+      "kb-004"
+    ],
+    "scores": [
+      9.78,
+      3.97,
+      3.48
+    ],
+    "answer": "Yes! New customers get 15% off their first order with the code **BREW15** (minimum order ₹499, one use per phone number).",
+    "route": "llm:big",
+    "latency_s": 0.87
+  },
+  {
+    "question": "Which grind should I choose for a French press?",
+    "input_tokens": 290,
+    "output_tokens": 28,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-009"
+    ],
+    "scores": [
+      12.83
+    ],
+    "answer": "For a French press, use a **coarse grind**.",
+    "route": "llm:big",
+    "latency_s": 0.97
+  },
+  {
+    "question": "One bottle in my pack arrived leaking. What can I do?",
+    "input_tokens": 413,
+    "output_tokens": 95,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-006",
+      "kb-016",
+      "kb-005"
+    ],
+    "scores": [
+      3.9,
+      3.3,
+      2.62
+    ],
+    "answer": "We’re sorry to hear that! Please send us a photo of the leaking bottle along with your order number within 48 hours of delivery. We’ll arrange a free replacement or a full refund, and the refund will reach your original payment method in 5–7 business days.",
+    "route": "llm:big",
+    "latency_s": 1.37
+  },
+  {
+    "question": "Does the Classic cold brew have sugar or milk in it?",
+    "input_tokens": 414,
+    "output_tokens": 61,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0,
+    "kb_ids": [
+      "kb-007",
+      "kb-010",
+      "kb-008"
+    ],
+    "scores": [
+      8.77,
+      6.19,
+      3.78
+    ],
+    "answer": "The Classic Cold Brew contains only filtered water and 100 % Arabica coffee – no sugar and no milk.",
+    "route": "llm:big",
+    "latency_s": 0.93
+  }
+]

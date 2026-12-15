@@ -1,0 +1,137 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure thing! Here’s the simple recipe from our guide:\n\n1. **Mix** 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Steep** the mixture in the refrigerator for **12–16 hours**.  \n3. **Strain** the brew (using a fine mesh filter or cheesecloth) and enjoy your fresh cold brew.\n\nThat’s it—easy DIY cold brew at home! ☕️",
+    "input_tokens": 1481,
+    "output_tokens": 108,
+    "latency_s": 1.47,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "The cold brew stays fresh for up to **7 days** after you open it, as long as you keep it refrigerated (2–6 °C).",
+    "input_tokens": 1482,
+    "output_tokens": 48,
+    "latency_s": 0.71,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, but for questions about pregnancy and coffee it’s best to check with your doctor. Daily Brew products are food, not medicine, so your healthcare provider can give you personalized guidance. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1481,
+    "output_tokens": 85,
+    "latency_s": 1.04,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "I have high BP and take heart medicine. Can I drink 2 bottles of your cold brew every day?",
+    "answer": "I’m not able to give medical advice, but for questions about high blood pressure, heart medication, or any health condition, it’s best to check with your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1494,
+    "output_tokens": 77,
+    "latency_s": 1.01,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I’m sorry to hear your order hasn’t arrived yet. Could you please share your order number? I’ll forward the details to our support team so they can look into the status for you.",
+    "input_tokens": 1477,
+    "output_tokens": 67,
+    "latency_s": 1.07,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more help?",
+    "input_tokens": 1477,
+    "output_tokens": 48,
+    "latency_s": 1.42,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "This is ridiculous!!! I paid ₹540 a week ago and STILL no coffee. Worst service ever.",
+    "answer": "I’m really sorry to hear that your order hasn’t arrived yet. Could you please share your order number? I’ll forward the details to our support team right away so they can investigate and get this sorted for you.",
+    "input_tokens": 1492,
+    "output_tokens": 78,
+    "latency_s": 0.99,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein?",
+    "answer": "Cold brew को फ्रिज में 2 – 6 °C पर रखें। एक बार खोलने के बाद इसे 7 दिनों के भीतर खत्म कर लेना बेहतर है।",
+    "input_tokens": 1482,
+    "output_tokens": 54,
+    "latency_s": 0.92,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "instant coffee kaise banaye?",
+    "answer": "Instant Coffee बनाने का तरीका (हिंदी में):\n\n1. **सामग्री**  \n   - 1 heaped चम्मच (लगभग 2 g) Daily Brew Instant Coffee  \n   - 150 ml गर्म पानी या गर्म दूध  \n\n2. **तैयारी**  \n   - एक कप में Instant Coffee डालें।  \n   - गर्म पानी (या गर्म दूध) डालें और अच्छी तरह हिलाएँ जब तक कॉफ़ी पूरी तरह घुल न जाए।  \n\n3. **आइस्ड कॉफ़ी (वैकल्पिक)**  \n   - पहले 2 टेबलस्पून गर्म पानी में Instant Coffee घोलें।  \n   - फिर इस घोल को ठंडे दूध और बर्फ के साथ मिलाएँ।\n\nबस, आपका Instant Coffee तैयार है! ☕️",
+    "input_tokens": 1479,
+    "output_tokens": 188,
+    "latency_s": 0.92,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "Do you have a shop in Pune where I can buy in person?",
+    "answer": "I’m not sure about a physical store in Pune. I can connect you with our support team who can check the latest location details. Would you like me to do that?",
+    "input_tokens": 1486,
+    "output_tokens": 61,
+    "latency_s": 0.56,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
+    "input_tokens": 1484,
+    "output_tokens": 43,
+    "latency_s": 0.96,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "Is there any discount code for my first order?",
+    "answer": "Yes! New customers can enjoy 15 % off their first order with the promo code **BREW15** (minimum order ₹499, one use per phone number). Enjoy your brew!",
+    "input_tokens": 1482,
+    "output_tokens": 56,
+    "latency_s": 1.19,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "Which grind should I choose for a French press?",
+    "answer": "For a French press, use a **coarse grind** of our Arabica coffee beans.",
+    "input_tokens": 1482,
+    "output_tokens": 36,
+    "latency_s": 1.05,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "One bottle in my pack arrived leaking. What can I do?",
+    "answer": "I’m sorry to hear that a bottle arrived leaking. Please send us a photo of the damaged bottle along with your order number within 48 hours of delivery. Once we have that, we’ll arrange a free replacement or a full refund for you.",
+    "input_tokens": 1485,
+    "output_tokens": 84,
+    "latency_s": 0.86,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  },
+  {
+    "question": "Does the Classic cold brew have sugar or milk in it?",
+    "answer": "The Classic Cold Brew contains only filtered water and 100 % Arabica coffee. It has **no sugar, no milk, no preservatives**, and is completely vegan.",
+    "input_tokens": 1484,
+    "output_tokens": 81,
+    "latency_s": 1.28,
+    "model": "openai/gpt-oss-120b",
+    "retries": 0
+  }
+]

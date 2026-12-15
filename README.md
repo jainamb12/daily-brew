@@ -43,18 +43,32 @@ Two small additions for quality: a `keywords:` line on each KB entry (search ali
 
 ### Results
 
-> **To fill:** run the commands above with your key, mark `eval/scores_hand.csv` yourself, run `python measure.py`, and paste its table here. Do not paste numbers from a mock run.
+Real run on Groq, 16 Dec 2026 (`results_*.json`, full per-question breakdown in `results/report.md`):
 
-| Version | Avg input tokens | Avg output tokens | Est. cost per 1,000 questions (₹) | Avg latency (s) | Good answers (out of 15) |
-|---|---|---|---|---|---|
-| Baseline | | | | | |
-| Retrieval only (ablation) | | | | | |
-| Mine | | | | | |
+| Version | Avg input tokens | Avg output tokens | Est. cost per 1,000 questions (₹) | Avg latency (s) | LLM calls | Good answers, hand (out of 15) | Good answers, LLM judge (out of 15) |
+|---|---|---|---|---|---|---|---|
+| Baseline (whole KB, gpt-oss-120b) | 1483 | 74 | 47.71 | 1.03 | 15 / 15 | TODO | 15 |
+| Retrieval only (ablation, gpt-oss-120b) | 345 | 61 | 13.83 | 0.96 | 15 / 15 | TODO | 14 |
+| **Mine** (skip + retrieval + routing) | **277** | **52** | **6.86** | **0.73** | **12 / 15** | TODO | **15** |
+
+**Mine is ~86% cheaper per question than the baseline (₹6.86 vs ₹47.71 per 1,000) with no drop in judged quality.** Avg latency for Mine counts the 3 template answers as ~0 s; over LLM calls only it is 0.92 s (baseline 1.03 s). Average tokens for Mine include the 3 template answers as 0 tokens.
+
+Where the saving comes from:
+- **Retrieval** does most of it: input tokens 1483 → 345 (−77%), cost ₹47.71 → ₹13.83.
+- **Skipping the LLM + small model** halves what is left: ₹13.83 → ₹6.86. 3 of 15 questions need no LLM at all; 10 of the remaining 12 go to the small model.
+
+What the answers showed (read all 45 by hand):
+- The ablation answered "My order hasn't arrived" with "share your order number so *I* can check the status", and the angry customer with "share your order number **or the email you used**". The bot can't do either and does not hand over to support as kb-004 requires. The order-status template in Mine fixes both by design.
+- Mine's pregnancy answer (Q3) is correct but terse ("I'm not sure; please check with your doctor…"); the "keep it short" rule costs some warmth there.
+- Mine's Pune-shop answer (Q10) adds "we currently ship all orders online", which the KB does not literally say. Harmless here, but it is the small model filling a gap.
+- **The LLM judge is lenient.** It passed all 15 for both Baseline and Mine, and in the ablation it caught Q5 but passed Q7, which has the same problem. So the judge is a cross-check only; the hand column is the real score. A 15-question set where both versions get ~everything right also can't show small quality differences. A bigger, harder eval is the first next step.
 
 **Cost formula** (`measure.py`), per answer, using the price of the model that actually answered:
 `cost ₹ = (input_tokens × input $/1M + output_tokens × output $/1M) / 1,000,000 × ₹ per $`,
 then "per 1,000 questions" = mean × 1,000. Template answers cost ₹0.
 Prices (Groq, from console.groq.com/docs/models on 16 Dec 2026, in `pricing.json`): gpt-oss-120b $0.33 in / $0.71 out, gpt-oss-20b $0.17 in / $0.36 out per 1M tokens; 1 USD = ₹88.
+
+**API spend for this whole assignment:** ₹0 billed (Groq free tier). At list prices the three runs above (45 answers) come to about ₹1, and the 45 judge calls to well under ₹1 more.
 
 **How to read it honestly**
 - Token counts come from the provider's `usage` field, not estimates. gpt-oss models reason before answering and bill that as output tokens; `reasoning_effort=low` keeps it small but it *is* counted.

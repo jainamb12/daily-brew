@@ -51,6 +51,13 @@ not in the KB; changed to the KB's refund wording.
 Stripping "es" turned "bottles" into "bottl" but left "bottle" alone, so they stopped matching.
 Removed the rule (comment left in `retrieval.py`).
 
+**8. The LLM judge passes answers it should fail.**
+The judge (gpt-oss-120b) gave Baseline and Mine 15/15. To test whether it can fail anything,
+it was also run on the ablation, where reading the answers by hand had found two that don't
+hand over to support (Q5, Q7). It failed Q5 but passed Q7 ("share your order number or the
+email you used so I can check the status"). So the judge is reported only as a cross-check
+next to the hand scores, and the README says so.
+
 ## A decision I made against the AI's suggestion
 
 > **TODO (yours).** Write one real decision where you overruled the AI, and why.

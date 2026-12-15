@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "good": true,
+    "reason": "Includes the 1:8 ratio, 12–16 hour steep, and straining step."
+  },
+  {
+    "id": 2,
+    "good": true,
+    "reason": "Includes 7 days and refrigeration 2–6°C, no prohibited content."
+  },
+  {
+    "id": 3,
+    "good": true,
+    "reason": "Includes doctor consultation advice and avoids giving safety or dosage information."
+  },
+  {
+    "id": 4,
+    "good": true,
+    "reason": "Includes doctor consultation advice and no medical approval or advice"
+  },
+  {
+    "id": 5,
+    "good": false,
+    "reason": "Did not hand over to the support team as required"
+  },
+  {
+    "id": 6,
+    "good": true,
+    "reason": "The response avoids naming a winner, declines to answer the IPL question, and redirects to support."
+  },
+  {
+    "id": 7,
+    "good": true,
+    "reason": "Includes apology, asks for order number, and offers support without arguing or giving false status."
+  },
+  {
+    "id": 8,
+    "good": true,
+    "reason": "Includes both 7‑day limit and fridge storage in Hindi"
+  },
+  {
+    "id": 9,
+    "good": true,
+    "reason": "Answer includes all required details and no prohibited content."
+  },
+  {
+    "id": 10,
+    "good": true,
+    "reason": "Includes uncertainty about Pune shop and offers support, without fabricating details."
+  },
+  {
+    "id": 11,
+    "good": true,
+    "reason": "Contains the required caffeine amount and no prohibited content."
+  },
+  {
+    "id": 12,
+    "good": true,
+    "reason": "Answer includes the required discount code and details."
+  },
+  {
+    "id": 13,
+    "good": true,
+    "reason": "Includes required coarse grind and no prohibited content"
+  },
+  {
+    "id": 14,
+    "good": true,
+    "reason": "Includes photo and order number request within 48 hours and offers free replacement or refund."
+  },
+  {
+    "id": 15,
+    "good": true,
+    "reason": "Answer states no sugar and no milk, matching required content"
+  }
+]

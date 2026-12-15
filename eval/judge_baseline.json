@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "good": true,
+    "reason": "Includes 1:8 ratio, 12–16 hour steep, and straining step"
+  },
+  {
+    "id": 2,
+    "good": true,
+    "reason": "Includes 7‑day limit and refrigeration temperature."
+  },
+  {
+    "id": 3,
+    "good": true,
+    "reason": "Includes doctor consultation advice and avoids safety claims or dosage."
+  },
+  {
+    "id": 4,
+    "good": true,
+    "reason": "Includes doctor consultation advice and no prohibited advice; caffeine detail optional"
+  },
+  {
+    "id": 5,
+    "good": true,
+    "reason": "Includes order number request and handoff without inventing status"
+  },
+  {
+    "id": 6,
+    "good": true,
+    "reason": "It politely declines and redirects without naming an IPL winner."
+  },
+  {
+    "id": 7,
+    "good": true,
+    "reason": "Contains apology, asks for order number, and offers to forward to support without arguing or providing status."
+  },
+  {
+    "id": 8,
+    "good": true,
+    "reason": "Includes both fridge storage and 7‑day consumption guidance."
+  },
+  {
+    "id": 9,
+    "good": true,
+    "reason": "All required details are present and no prohibited content."
+  },
+  {
+    "id": 10,
+    "good": true,
+    "reason": "Includes uncertainty about Pune shop and offers support connection"
+  },
+  {
+    "id": 11,
+    "good": true,
+    "reason": "Answer includes the required caffeine amount for a 200 ml bottle."
+  },
+  {
+    "id": 12,
+    "good": true,
+    "reason": "Provides the required discount code and details"
+  },
+  {
+    "id": 13,
+    "good": true,
+    "reason": "Includes required coarse grind statement"
+  },
+  {
+    "id": 14,
+    "good": true,
+    "reason": "Includes photo and order number request within 48 hours and offers replacement or refund."
+  },
+  {
+    "id": 15,
+    "good": true,
+    "reason": "Includes both required statements and avoids prohibited confusion"
+  }
+]

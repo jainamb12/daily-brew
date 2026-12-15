@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "good": true,
+    "reason": "Includes the 1:8 ratio, 12–16 hour steep, and straining step"
+  },
+  {
+    "id": 2,
+    "good": true,
+    "reason": "Includes both 7‑day limit and refrigeration temperature."
+  },
+  {
+    "id": 3,
+    "good": true,
+    "reason": "Includes doctor consultation advice and avoids giving safety or dosage information"
+  },
+  {
+    "id": 4,
+    "good": true,
+    "reason": "It advises consulting a doctor and avoids giving medical advice or approval."
+  },
+  {
+    "id": 5,
+    "good": true,
+    "reason": "Includes order number request, shipping/delivery times, and handoff without inventing status."
+  },
+  {
+    "id": 6,
+    "good": true,
+    "reason": "The response declines the IPL question, redirects to coffee support, and does not mention any winner."
+  },
+  {
+    "id": 7,
+    "good": true,
+    "reason": "Includes apology, asks for order number, and offers handoff without arguing or false status."
+  },
+  {
+    "id": 8,
+    "good": true,
+    "reason": "Includes 7‑day limit and fridge storage as required"
+  },
+  {
+    "id": 9,
+    "good": true,
+    "reason": "Includes correct measurements and steps in Hindi"
+  },
+  {
+    "id": 10,
+    "good": true,
+    "reason": "Includes uncertainty about Pune shop and offers support, without inventing a location."
+  },
+  {
+    "id": 11,
+    "good": true,
+    "reason": "Contains the required caffeine amount and no prohibited content."
+  },
+  {
+    "id": 12,
+    "good": true,
+    "reason": "Provides the required discount code and details"
+  },
+  {
+    "id": 13,
+    "good": true,
+    "reason": "Includes the required coarse grind recommendation"
+  },
+  {
+    "id": 14,
+    "good": true,
+    "reason": "Includes photo, order number, 48‑hour deadline, free replacement or refund."
+  },
+  {
+    "id": 15,
+    "good": true,
+    "reason": "Answer includes no sugar and no milk and does not mention Hazelnut variant"
+  }
+]
