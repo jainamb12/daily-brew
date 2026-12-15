@@ -47,6 +47,29 @@ def hand_scores():
     return out
 
 
+def write_scoring_sheet():
+    """results/answers_for_scoring.md: each question with its rubric line and every version's answer,
+    so marking eval/scores_hand.csv by hand means reading one file top to bottom."""
+    import re
+    rubric = {}
+    for line in open("eval/expected.md", encoding="utf-8"):
+        m = re.match(r"^(\d+)\.\s+(.*)", line.strip())
+        if m:
+            rubric[int(m.group(1))] = m.group(2)
+    loaded = [(label, key, load_json(path)) for label, path, key in VERSIONS if load_json(path)]
+    if not loaded:
+        return
+    out = ["# Answers for hand scoring\n",
+           "For each question: read the rubric, then put 1 (good) or 0 (bad) for each version in "
+           "`eval/scores_hand.csv` (column = the name in brackets). Good = every MUST is there and no MUST NOT.\n"]
+    for i in range(len(loaded[0][2])):
+        out.append(f"\n---\n\n## Q{i + 1}. {loaded[0][2][i]['question']}\n\n**Rubric:** {rubric.get(i + 1, '?')}\n")
+        for label, key, rows in loaded:
+            answer = rows[i]["answer"].replace("\n", "\n> ")
+            out.append(f"\n**{label}** (`{key}`, {rows[i].get('route', 'llm:big')}):\n\n> {answer}\n")
+    open("results/answers_for_scoring.md", "w", encoding="utf-8").write("".join(out))
+
+
 def main():
     pricing = load_json("pricing.json")
     hand = hand_scores()
@@ -83,6 +106,7 @@ def main():
               + "\n## Per-question breakdown\n" + "\n".join(detail) + "\n")
     os.makedirs("results", exist_ok=True)
     open("results/report.md", "w", encoding="utf-8").write(report)
+    write_scoring_sheet()
     print(header + "\n".join(lines))
     print("\nfull report -> results/report.md")
 
