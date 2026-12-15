@@ -1,0 +1,4 @@
+id: kb-013
+topic: orders
+keywords: shipping charge, delivery fee, free delivery, free shipping, minimum order
+text: Shipping is free on orders of ₹499 or more. Orders below ₹499 have a ₹49 delivery fee.

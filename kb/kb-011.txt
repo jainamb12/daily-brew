@@ -1,0 +1,4 @@
+id: kb-011
+topic: offers
+keywords: discount, coupon, promo code, offer, first order, BREW15, sale, deal
+text: New customers get 15% off their first order with code BREW15 (minimum order ₹499, one use per phone number). Only one coupon can be used per order.

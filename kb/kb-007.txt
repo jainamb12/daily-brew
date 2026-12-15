@@ -1,0 +1,4 @@
+id: kb-007
+topic: products
+keywords: ingredients, sugar, dairy, milk, vegan, allergens, nuts, preservatives, sweetened
+text: Classic Cold Brew contains only filtered water and 100% Arabica coffee: no sugar, no milk, no preservatives, and it is vegan. Hazelnut Cold Brew adds natural hazelnut flavour and 4 g cane sugar per bottle; it is made in a facility that also handles tree nuts.

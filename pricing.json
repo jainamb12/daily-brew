@@ -1,0 +1,8 @@
+{
+  "_note": "USD per 1M tokens. Source: console.groq.com/docs/models, read 2026-12-16. Re-check before you trust the cost column; edit here, not in code.",
+  "usd_to_inr": 88.0,
+  "models": {
+    "openai/gpt-oss-120b": {"input": 0.33, "output": 0.71},
+    "openai/gpt-oss-20b": {"input": 0.17, "output": 0.36}
+  }
+}

@@ -1,0 +1,4 @@
+id: kb-001
+topic: storage
+keywords: shelf life, how long, last, expiry, fridge, refrigerate, opened, keep fresh
+text: Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.

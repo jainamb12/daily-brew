@@ -1,0 +1,4 @@
+id: kb-009
+topic: brewing
+keywords: grind size, French press, pour over, espresso, moka pot, filter, South Indian filter, beans
+text: Grind size for our beans: coarse for French press and cold brew, medium for pour-over and South Indian filter, fine for espresso and moka pot. You can choose whole bean or a ground option at checkout.

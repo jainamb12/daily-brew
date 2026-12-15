@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Brew · Where is my order?</title>
+<style>
+  :root { --ink:#1f1a17; --muted:#6b625c; --line:#e6e0da; --bg:#faf8f6; --card:#fff;
+          --brand:#6b3e26; --red:#b42318; --red-bg:#fef3f2; --amber:#b54708; --amber-bg:#fffaeb;
+          --green:#067647; --green-bg:#ecfdf3; --blue:#175cd3; --blue-bg:#eff8ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--brand); color:#fff; padding:14px 20px; display:flex; gap:16px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0; }
+  header small { opacity:.8; }
+  nav { display:flex; gap:4px; padding:0 20px; background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; }
+  nav button { border:0; background:none; padding:12px 14px; font:inherit; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+  nav button.active { color:var(--ink); border-bottom-color:var(--brand); font-weight:600; }
+  main { max-width:1100px; margin:0 auto; padding:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:14px; }
+  form.search { display:flex; gap:8px; margin-bottom:16px; }
+  input[type=text] { flex:1; padding:10px 12px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+  button.primary { background:var(--brand); color:#fff; border:0; border-radius:8px; padding:10px 16px; font:inherit; cursor:pointer; }
+  button.secondary { background:#fff; border:1px solid var(--line); border-radius:8px; padding:8px 12px; font:inherit; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:default; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:500; font-size:13px; }
+  tr.flagged td { background:var(--red-bg); }
+  .mono { font-family: ui-monospace, Consolas, monospace; font-size:13px; }
+  .muted { color:var(--muted); }
+  .pill { display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; font-weight:600; }
+  .s-packed { background:var(--amber-bg); color:var(--amber); }
+  .s-shipped { background:var(--blue-bg); color:var(--blue); }
+  .s-delivered { background:var(--green-bg); color:var(--green); }
+  .s-returned { background:#f2f4f7; color:#344054; }
+  .flag { display:inline-block; margin:2px 4px 2px 0; padding:2px 8px; border-radius:6px; font-size:12px; background:var(--red-bg); color:var(--red); border:1px solid #fecdca; }
+  .ticket-head { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .msg { font-size:16px; margin:6px 0 10px; }
+  textarea { width:100%; min-height:96px; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; resize:vertical; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:8px; }
+  .error { color:var(--red); }
+  .ok { color:var(--green); }
+  .grid2 { display:grid; grid-template-columns: 1fr; gap:14px; }
+  @media (min-width: 900px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px) { .hide-sm { display:none; } main { padding:12px; } }
+</style>
+</head>
+<body>
+<header><h1>Daily Brew · Where is my order?</h1><small id="asof"></small></header>
+<nav>
+  <button data-tab="tickets" class="active">Open tickets <span id="tcount"></span></button>
+  <button data-tab="search">Search</button>
+  <button data-tab="flags">Flags <span id="fcount"></span></button>
+</nav>
+<main>
+  <section id="tab-tickets"></section>
+  <section id="tab-search" hidden>
+    <form class="search" id="searchForm">
+      <input type="text" id="q" placeholder="Phone (9876500011), order ID (DB10231) or AWB (DL883201)" autocomplete="off">
+      <button class="primary">Search</button>
+    </form>
+    <div id="searchResult"></div>
+  </section>
+  <section id="tab-flags" hidden></section>
+</main>
+<script>
+// Everything from the server goes through esc(): ticket messages are typed by customers,
+// so inserting them as raw HTML would let anyone run script in the support agent's browser.
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = iso => iso ? new Date(iso).toLocaleString("en-IN", {day:"2-digit", month:"short", hour:"2-digit", minute:"2-digit"}) : "–";
+const pill = s => `<span class="pill s-${esc(s)}">${esc(s)}</span>`;
+const flagsHtml = fl => (fl || []).map(f => `<span class="flag">⚑ ${esc(f.label)}</span>`).join("");
+const asOfParam = new URLSearchParams(location.search).get("as_of");
+const api = path => fetch(path + (asOfParam ? (path.includes("?") ? "&" : "?") + "as_of=" + encodeURIComponent(asOfParam) : ""))
+  .then(async r => ({ok: r.ok, data: await r.json()}));
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("active", x === b));
+  document.querySelectorAll("main > section").forEach(s => s.hidden = s.id !== "tab-" + b.dataset.tab);
+});
+
+function ordersTable(orders) {
+  return `<table><thead><tr><th>Order</th><th>Placed</th><th>Status</th><th class="hide-sm">Courier / AWB</th>
+    <th class="hide-sm">Items</th><th>Total</th></tr></thead><tbody>` + orders.map(o => `
+    <tr class="${o.flags && o.flags.length ? "flagged" : ""}">
+      <td class="mono">${esc(o.order_id)}</td><td>${fmt(o.created_at)}</td>
+      <td>${pill(o.status)}<div>${flagsHtml(o.flags)}</div></td>
+      <td class="hide-sm">${esc(o.courier || "–")}<div class="mono muted">${esc(o.awb || "")}</div></td>
+      <td class="hide-sm">${esc(o.items)}</td><td>₹${esc(o.total)}</td></tr>`).join("") + "</tbody></table>";
+}
+
+async function loadTickets() {
+  const {data} = await api("/api/tickets");
+  document.getElementById("asof").textContent = "as of " + fmt(data.as_of);
+  document.getElementById("tcount").textContent = `(${data.tickets.length})`;
+  const el = document.getElementById("tab-tickets");
+  if (!data.tickets.length) { el.innerHTML = `<div class="card muted">No open tickets 🎉</div>`; return; }
+  // Flagged tickets first, then oldest first: those customers have waited longest.
+  data.tickets.sort((a, b) => (b.flags.length > 0) - (a.flags.length > 0) || a.ticket.created_at.localeCompare(b.ticket.created_at));
+  el.innerHTML = data.tickets.map(t => {
+    const o = t.latest_order;
+    return `<div class="card" id="card-${esc(t.ticket.ticket_id)}">
+      <div class="ticket-head">
+        <div><b>${esc(t.ticket.ticket_id)}</b> · ${esc(t.ticket.channel)} · ${fmt(t.ticket.created_at)}
+          · <a href="#" data-phone="${esc(t.ticket.customer_phone)}" class="mono">${esc(t.ticket.customer_phone)}</a></div>
+        <div>${flagsHtml(t.flags)}</div>
+      </div>
+      <div class="msg">“${esc(t.ticket.message)}”</div>
+      <div class="muted">${o ? `Latest order <span class="mono">${esc(o.order_id)}</span> · ${esc(o.customer_name)} · ${pill(o.status)}
+        · ${esc(o.items)} · ₹${esc(o.total)} · placed ${fmt(o.created_at)}${o.courier ? ` · ${esc(o.courier)} <span class="mono">${esc(o.awb)}</span>` : ""}`
+        : "No order found for this phone number"}</div>
+      <div class="muted" style="margin-top:10px;font-size:13px">Suggested reply (${esc(t.suggested_reply.why)}). Edit before sending:</div>
+      <textarea>${esc(t.suggested_reply.text)}</textarea>
+      <div class="row">
+        <button class="primary" data-send="${esc(t.ticket.ticket_id)}">Mark as sent</button>
+        <button class="secondary" data-copy>Copy</button>
+        <span class="muted" style="font-size:13px">Saves the reply and closes the ticket. This demo does not message the customer.</span>
+        <span class="status"></span>
+      </div></div>`;
+  }).join("");
+}
+
+document.addEventListener("click", async e => {
+  const phone = e.target.dataset.phone;
+  if (phone) { e.preventDefault(); document.querySelector('nav button[data-tab="search"]').click();
+               document.getElementById("q").value = phone; return doSearch(); }
+  if (e.target.hasAttribute("data-copy")) {
+    const ta = e.target.closest(".card").querySelector("textarea");
+    await navigator.clipboard.writeText(ta.value); e.target.textContent = "Copied"; return;
+  }
+  const id = e.target.dataset.send;
+  if (id) {
+    const card = e.target.closest(".card"), status = card.querySelector(".status");
+    e.target.disabled = true;
+    const r = await fetch(`/api/tickets/${encodeURIComponent(id)}/reply`, {method: "POST",
+      headers: {"Content-Type": "application/json"}, body: JSON.stringify({reply: card.querySelector("textarea").value})});
+    const data = await r.json();
+    if (r.ok) { status.className = "status ok"; status.textContent = "Saved ✓"; card.style.opacity = .55; loadFlags(); }
+    else { status.className = "status error"; status.textContent = data.error; e.target.disabled = false; }
+  }
+});
+
+async function doSearch(ev) {
+  if (ev) ev.preventDefault();
+  const q = document.getElementById("q").value, out = document.getElementById("searchResult");
+  const {ok, data} = await api("/api/search?q=" + encodeURIComponent(q));
+  if (!ok) { out.innerHTML = `<div class="card error">${esc(data.error)}</div>`; return; }
+  out.innerHTML = `<div class="card"><b>${esc(data.customer_name)}</b> · <span class="mono">${esc(data.phone)}</span>
+      <span class="muted">· matched by ${esc(data.matched_by.replace("_", " "))} · ${data.orders.length} orders, newest first</span>
+      ${ordersTable(data.orders)}</div>` + (data.tickets.length ? `<div class="card"><b>Tickets</b><table><tbody>` +
+      data.tickets.map(t => `<tr><td class="mono">${esc(t.ticket_id)}</td><td>${fmt(t.created_at)}</td><td>${esc(t.status)}</td>
+      <td>${esc(t.message)}${t.sent_reply ? `<div class="muted">↳ ${esc(t.sent_reply)}</div>` : ""}</td></tr>`).join("") + `</tbody></table></div>` : "");
+}
+document.getElementById("searchForm").onsubmit = doSearch;
+
+async function loadFlags() {
+  const {data} = await api("/api/flags");
+  document.getElementById("fcount").textContent = `(${data.stuck_orders.length + data.multi_ticket_customers.length})`;
+  document.getElementById("tab-flags").innerHTML = `<div class="grid2">
+    <div class="card"><b>Shipped more than 7 days ago, not delivered</b> <span class="muted">(${data.stuck_orders.length})</span>
+      <table><thead><tr><th>Order</th><th>Customer</th><th>Courier / AWB</th><th>Why</th></tr></thead><tbody>` +
+      data.stuck_orders.map(o => `<tr><td class="mono">${esc(o.order_id)}</td>
+        <td>${esc(o.customer_name)}<div><a href="#" class="mono" data-phone="${esc(o.customer_phone)}">${esc(o.customer_phone)}</a></div></td>
+        <td>${esc(o.courier)}<div class="mono muted">${esc(o.awb)}</div></td><td>${flagsHtml(o.flags)}</td></tr>`).join("") +
+    `</tbody></table></div>
+    <div class="card"><b>Customers with more than 1 open ticket</b> <span class="muted">(${data.multi_ticket_customers.length})</span>
+      <table><thead><tr><th>Customer</th><th>Open</th><th>Tickets</th></tr></thead><tbody>` +
+      data.multi_ticket_customers.map(c => `<tr><td>${esc(c.customer_name || "Unknown")}
+        <div><a href="#" class="mono" data-phone="${esc(c.customer_phone)}">${esc(c.customer_phone)}</a></div></td>
+        <td>${esc(c.open_tickets)}</td><td class="mono">${esc(c.ticket_ids)}</td></tr>`).join("") +
+    `</tbody></table></div></div>`;
+}
+
+loadTickets(); loadFlags();
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+id: kb-003
+topic: health-safety
+keywords: pregnancy, pregnant, breastfeeding, heart, blood pressure, BP, medicine, medication, doctor, health, safe, children, kids
+text: Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice.

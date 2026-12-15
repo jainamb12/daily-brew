@@ -1,0 +1,4 @@
+id: kb-014
+topic: orders
+keywords: payment, COD, cash on delivery, UPI, card, net banking, pay
+text: We accept UPI, debit and credit cards, net banking and wallets. Cash on delivery is available on orders up to ₹2,000 with a ₹30 COD fee.

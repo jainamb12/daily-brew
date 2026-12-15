@@ -1,0 +1,4 @@
+id: kb-017
+topic: orders
+keywords: delivery areas, pin code, serviceable, deliver to my city, international, outside India
+text: We deliver to most pin codes across India; enter your pin code on the product page to check delivery. We do not ship outside India yet.

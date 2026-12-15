@@ -1,0 +1,4 @@
+id: kb-010
+topic: brewing
+keywords: serve, serving, dilute, milk, iced latte, ice, mixer, how to drink cold brew
+text: Daily Brew cold brew is ready to drink. Shake well and serve chilled over ice. For an iced latte, mix 1 bottle with 100 ml cold milk; add sugar or syrup to taste.

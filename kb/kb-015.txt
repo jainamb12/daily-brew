@@ -1,0 +1,4 @@
+id: kb-015
+topic: orders
+keywords: cancel order, cancellation, change address, modify order
+text: You can cancel an order or change the delivery address until it ships (usually within 24 hours of ordering) from My Orders or by contacting support. Once shipped, orders cannot be cancelled.

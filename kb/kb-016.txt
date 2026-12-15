@@ -1,0 +1,4 @@
+id: kb-016
+topic: orders
+keywords: return, refund, damaged, leaking, broken, wrong item, replacement, missing
+text: Cold brew and opened coffee cannot be returned for hygiene reasons. If an item arrives damaged, leaking or wrong, share a photo with the order number within 48 hours of delivery and we will send a free replacement or a full refund. Refunds reach the original payment method in 5–7 business days.

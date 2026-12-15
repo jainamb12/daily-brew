@@ -1,0 +1,151 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,8103865719,2026-11-23T02:22:34,instagram,App says delivered but I didn't get anything,open
+T504,8966319314,2026-11-26T15:57:30,whatsapp,"Delivered to the wrong flat I think, can you check?",closed
+T505,9851604817,2026-11-30T19:41:46,email,"Delivered to the wrong flat I think, can you check?",open
+T506,6783908470,2026-12-01T00:07:20,email,Got my order but one bottle was leaking,open
+T507,8812604223,2026-12-01T00:41:48,whatsapp,"Delivered to the wrong flat I think, can you check?",open
+T508,7672946671,2026-12-01T04:35:08,whatsapp,Got my order but one bottle was leaking,closed
+T509,6965610143,2026-12-02T05:27:58,instagram,Got my order but one bottle was leaking,closed
+T510,8156915452,2026-12-03T00:01:02,instagram,Got my order but one bottle was leaking,open
+T511,8156915452,2026-12-03T06:36:35,instagram,"Please reply, it's urgent",open
+T512,8141397552,2026-12-03T23:13:48,whatsapp,Got my order but one bottle was leaking,open
+T513,6083505830,2026-12-04T06:45:01,instagram,Got my order but one bottle was leaking,open
+T514,6447394731,2026-12-04T10:59:44,phone,"Delivered to the wrong flat I think, can you check?",open
+T515,7603323098,2026-12-04T11:19:44,whatsapp,Order kab aayega?,open
+T516,9945314737,2026-12-04T15:53:31,phone,Got my order but one bottle was leaking,open
+T517,9676527758,2026-12-04T16:46:32,whatsapp,Got my order but one bottle was leaking,closed
+T518,8024026811,2026-12-04T18:40:21,instagram,"Delivered to the wrong flat I think, can you check?",open
+T519,9648350305,2026-12-04T20:44:45,whatsapp,"Delivered to the wrong flat I think, can you check?",open
+T520,9133959629,2026-12-04T23:47:12,instagram,Got my order but one bottle was leaking,open
+T521,9131712748,2026-12-05T02:10:19,instagram,"Delivered to the wrong flat I think, can you check?",closed
+T522,9446660993,2026-12-05T09:11:59,email,Got my order but one bottle was leaking,open
+T523,8403317393,2026-12-05T19:29:33,whatsapp,Got my order but one bottle was leaking,open
+T524,9966416052,2026-12-06T03:27:55,phone,Got my order but one bottle was leaking,open
+T525,6065180170,2026-12-06T10:10:02,whatsapp,Got my order but one bottle was leaking,closed
+T526,9139718707,2026-12-06T12:30:04,email,"Delivered to the wrong flat I think, can you check?",closed
+T527,8564729293,2026-12-07T06:30:05,email,App says delivered but I didn't get anything,closed
+T528,6380003075,2026-12-08T09:36:11,phone,Got my order but one bottle was leaking,open
+T529,6965569816,2026-12-08T21:14:02,email,App says delivered but I didn't get anything,open
+T530,7993056164,2026-12-09T00:23:47,phone,where is my order??,open
+T531,6965569816,2026-12-09T02:28:09,email,Any update on this??,open
+T532,8411998679,2026-12-09T05:20:01,whatsapp,Got my order but one bottle was leaking,open
+T533,8171870262,2026-12-09T09:35:12,email,"Delivered to the wrong flat I think, can you check?",closed
+T534,6811437447,2026-12-09T14:04:44,whatsapp,Got my order but one bottle was leaking,open
+T535,6632424154,2026-12-09T18:16:20,whatsapp,App says delivered but I didn't get anything,open
+T536,6351823374,2026-12-10T04:16:58,whatsapp,Tracking hasn't updated in 3 days,open
+T537,7126788861,2026-12-10T07:06:24,phone,App says delivered but I didn't get anything,closed
+T538,6500978820,2026-12-10T15:35:01,email,App says delivered but I didn't get anything,open
+T539,9338484219,2026-12-10T17:22:31,phone,App says delivered but I didn't get anything,closed
+T540,8134332003,2026-12-10T18:06:09,whatsapp,"Hi, what's the status of my order?",open
+T541,7917251355,2026-12-10T21:11:45,whatsapp,Got my order but one bottle was leaking,closed
+T542,6392827229,2026-12-11T00:23:16,instagram,App says delivered but I didn't get anything,open
+T543,9218159970,2026-12-11T04:45:49,whatsapp,App says delivered but I didn't get anything,closed
+T544,8704331541,2026-12-11T05:07:25,whatsapp,App says delivered but I didn't get anything,open
+T545,6334123281,2026-12-11T06:08:58,instagram,App says delivered but I didn't get anything,closed
+T546,8883755037,2026-12-11T07:53:16,email,Got my order but one bottle was leaking,open
+T547,9693676320,2026-12-11T09:58:58,email,Got my order but one bottle was leaking,closed
+T548,7875099770,2026-12-11T10:44:32,whatsapp,"Need my cold brew before the weekend, any update?",open
+T549,9384066658,2026-12-11T14:33:56,email,Got my order but one bottle was leaking,closed
+T550,6453017426,2026-12-11T19:43:44,whatsapp,Got my order but one bottle was leaking,open
+T551,7280920242,2026-12-11T21:31:40,phone,"Delivered to the wrong flat I think, can you check?",closed
+T552,8740748217,2026-12-12T00:47:42,whatsapp,App says delivered but I didn't get anything,open
+T553,9291486528,2026-12-12T02:09:47,email,Please tell me when my coffee will arrive,open
+T554,8386632270,2026-12-12T02:41:06,phone,App says delivered but I didn't get anything,closed
+T555,8883755037,2026-12-12T03:48:24,email,Still waiting. This is the 2nd time I'm asking.,open
+T556,8574313291,2026-12-12T08:03:45,email,App says delivered but I didn't get anything,open
+T557,6145089935,2026-12-12T08:23:05,instagram,App says delivered but I didn't get anything,closed
+T558,6191485646,2026-12-12T08:23:36,whatsapp,App says delivered but I didn't get anything,closed
+T559,8304637454,2026-12-12T09:10:17,phone,App says delivered but I didn't get anything,open
+T560,7756798250,2026-12-12T17:13:58,whatsapp,App says delivered but I didn't get anything,open
+T561,9875985642,2026-12-12T18:51:19,phone,App says delivered but I didn't get anything,open
+T562,7750606853,2026-12-12T19:16:07,whatsapp,"Delivered to the wrong flat I think, can you check?",closed
+T563,9688937346,2026-12-12T19:27:34,email,App says delivered but I didn't get anything,open
+T564,8060983584,2026-12-12T20:18:26,instagram,Got my order but one bottle was leaking,closed
+T565,8679334101,2026-12-12T23:51:05,whatsapp,"It's been a week, still no delivery",open
+T566,6624731498,2026-12-13T01:48:52,phone,App says delivered but I didn't get anything,open
+T567,9360576627,2026-12-13T03:07:02,instagram,Got my order but one bottle was leaking,closed
+T568,8064317139,2026-12-13T03:48:16,phone,"Delivered to the wrong flat I think, can you check?",closed
+T569,7680182422,2026-12-13T05:38:21,instagram,App says delivered but I didn't get anything,open
+T570,8169409749,2026-12-13T08:30:44,whatsapp,App says delivered but I didn't get anything,open
+T571,6969395787,2026-12-13T09:24:16,whatsapp,hi where is my order,open
+T572,6516411955,2026-12-13T09:57:23,whatsapp,hi where is my order,open
+T573,8210202758,2026-12-13T10:05:57,email,where is my order??,open
+T574,6841241182,2026-12-13T11:06:35,whatsapp,"Delivered to the wrong flat I think, can you check?",open
+T575,6438057198,2026-12-13T11:47:35,whatsapp,Got my order but one bottle was leaking,open
+T576,7745299124,2026-12-13T15:58:04,whatsapp,"Delivered to the wrong flat I think, can you check?",open
+T577,8931034131,2026-12-13T16:02:46,whatsapp,Got my order but one bottle was leaking,closed
+T578,6438057198,2026-12-13T16:14:52,whatsapp,Any update on this??,open
+T579,6283857865,2026-12-13T17:12:11,email,"Delivered to the wrong flat I think, can you check?",open
+T580,6841241182,2026-12-13T17:58:59,whatsapp,Hello?? No reply yet,open
+T581,6586518506,2026-12-13T18:53:29,whatsapp,App says delivered but I didn't get anything,open
+T582,6013721510,2026-12-13T20:51:48,whatsapp,App says delivered but I didn't get anything,closed
+T583,9603859770,2026-12-13T21:36:31,instagram,"Delivered to the wrong flat I think, can you check?",closed
+T584,8751079911,2026-12-13T21:38:44,instagram,Got my order but one bottle was leaking,open
+T585,9978819148,2026-12-13T21:41:38,whatsapp,where is my order??,closed
+T586,8003691559,2026-12-13T22:28:07,email,"It's been a week, still no delivery",closed
+T587,8347955276,2026-12-13T23:10:28,whatsapp,"Delivered to the wrong flat I think, can you check?",closed
+T588,9112545738,2026-12-13T23:40:59,phone,App says delivered but I didn't get anything,open
+T589,6455623869,2026-12-14T02:38:26,email,Got my order but one bottle was leaking,open
+T590,7809885165,2026-12-14T02:46:43,whatsapp,Got my order but one bottle was leaking,open
+T591,7341918255,2026-12-14T04:11:41,whatsapp,"Need my cold brew before the weekend, any update?",open
+T592,7655110475,2026-12-14T05:59:47,instagram,Got my order but one bottle was leaking,open
+T593,9053494937,2026-12-14T07:20:17,whatsapp,Courier says out for delivery since yesterday,open
+T594,6849926189,2026-12-14T07:27:28,whatsapp,App says delivered but I didn't get anything,open
+T595,9535560932,2026-12-14T08:19:16,whatsapp,App says delivered but I didn't get anything,closed
+T596,8210202758,2026-12-14T09:15:51,email,Hello?? No reply yet,open
+T597,8594078161,2026-12-14T09:25:43,instagram,Courier says out for delivery since yesterday,closed
+T598,7266093796,2026-12-14T10:42:15,whatsapp,Got my order but one bottle was leaking,closed
+T599,6746120047,2026-12-14T11:21:24,email,App says delivered but I didn't get anything,open
+T600,7294131869,2026-12-14T11:38:19,phone,Got my order but one bottle was leaking,open
+T601,7354216894,2026-12-14T13:35:46,whatsapp,App says delivered but I didn't get anything,open
+T602,7694486959,2026-12-14T14:00:53,instagram,App says delivered but I didn't get anything,open
+T603,8736471027,2026-12-14T14:11:33,email,App says delivered but I didn't get anything,open
+T604,6027261493,2026-12-14T14:19:33,whatsapp,Please tell me when my coffee will arrive,open
+T605,7480396522,2026-12-14T14:57:31,instagram,Please tell me when my coffee will arrive,closed
+T606,7499125134,2026-12-14T16:19:54,instagram,Got my order but one bottle was leaking,open
+T607,9886239240,2026-12-14T16:35:30,email,"It's been a week, still no delivery",closed
+T608,7216995866,2026-12-14T19:02:36,email,Got my order but one bottle was leaking,open
+T609,8621850163,2026-12-14T19:36:13,email,Got my order but one bottle was leaking,closed
+T610,6842710947,2026-12-14T20:29:28,phone,Got my order but one bottle was leaking,closed
+T611,7534874016,2026-12-15T01:33:21,whatsapp,where is my order??,open
+T612,6913619399,2026-12-15T01:43:55,phone,"It's been a week, still no delivery",closed
+T613,8352181883,2026-12-15T02:19:26,phone,"Need my cold brew before the weekend, any update?",closed
+T614,8255341928,2026-12-15T03:01:08,whatsapp,"I never got my coffee, refund please",closed
+T615,8828148932,2026-12-15T03:25:33,email,"It's been a week, still no delivery",open
+T616,7141888059,2026-12-15T03:35:31,phone,"Delivered to the wrong flat I think, can you check?",open
+T617,7141888059,2026-12-15T03:41:43,phone,Hello?? No reply yet,open
+T618,7563942788,2026-12-15T05:06:23,instagram,Can you share the tracking link please?,open
+T619,9452577754,2026-12-15T05:19:03,whatsapp,mera order abhi tak nahi aaya,open
+T620,8796275705,2026-12-15T05:25:56,email,"It's been a week, still no delivery",closed
+T621,7354216894,2026-12-15T06:43:24,whatsapp,"Please reply, it's urgent",open
+T622,8958887947,2026-12-15T06:46:21,email,Got my order but one bottle was leaking,open
+T623,8873471434,2026-12-15T08:52:19,whatsapp,Courier says out for delivery since yesterday,open
+T624,8375758441,2026-12-15T08:56:17,phone,Got my order but one bottle was leaking,open
+T625,7592555625,2026-12-15T11:19:35,email,"It's been a week, still no delivery",open
+T626,8191088398,2026-12-15T11:26:21,whatsapp,"Delivered to the wrong flat I think, can you check?",closed
+T627,8182755394,2026-12-15T11:47:39,email,"Delivered to the wrong flat I think, can you check?",open
+T628,6226916697,2026-12-15T12:19:39,phone,Got my order but one bottle was leaking,open
+T629,9998543534,2026-12-15T13:33:38,whatsapp,mera order abhi tak nahi aaya,closed
+T630,7953767242,2026-12-15T13:38:36,whatsapp,Order kab aayega?,closed
+T631,8161369681,2026-12-15T14:36:13,whatsapp,Got my order but one bottle was leaking,open
+T632,8615470554,2026-12-15T14:43:33,whatsapp,hi where is my order,open
+T633,7556909275,2026-12-15T14:47:51,whatsapp,"It's been a week, still no delivery",closed
+T634,7334680072,2026-12-15T14:49:32,instagram,"It's been a week, still no delivery",closed
+T635,7801184895,2026-12-15T15:00:27,whatsapp,"Delivered to the wrong flat I think, can you check?",open
+T636,9299468044,2026-12-15T15:10:08,email,App says delivered but I didn't get anything,open
+T637,9582710910,2026-12-15T15:13:21,instagram,"Delivered to the wrong flat I think, can you check?",closed
+T638,7914283411,2026-12-15T15:21:36,whatsapp,"It's been a week, still no delivery",open
+T639,7801184895,2026-12-15T15:31:45,whatsapp,Still waiting. This is the 2nd time I'm asking.,open
+T640,6226916697,2026-12-15T16:13:50,phone,Hello?? No reply yet,open
+T641,9464170805,2026-12-15T17:37:21,email,Got my order but one bottle was leaking,closed
+T642,7992299590,2026-12-15T18:08:03,whatsapp,"It's been a week, still no delivery",open
+T643,9947284639,2026-12-15T18:51:04,whatsapp,"Need my cold brew before the weekend, any update?",open
+T644,9865086376,2026-12-15T18:56:20,email,"Delivered to the wrong flat I think, can you check?",closed
+T645,8141832856,2026-12-15T19:04:38,phone,Please tell me when my coffee will arrive,closed
+T646,9016873395,2026-12-15T19:16:24,phone,mera order abhi tak nahi aaya,closed
+T647,6251778528,2026-12-15T19:24:54,instagram,App says delivered but I didn't get anything,closed
+T648,7172233206,2026-12-15T19:30:54,whatsapp,Got my order but one bottle was leaking,closed
+T649,6858877043,2026-12-15T19:31:56,whatsapp,Order kab aayega?,open
+T650,9120750110,2026-12-15T19:50:32,email,App says delivered but I didn't get anything,closed

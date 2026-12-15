@@ -1,0 +1,4 @@
+id: kb-004
+topic: orders
+keywords: order status, where is my order, not arrived, delivery time, shipping time, track, late, delayed
+text: Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. For order status, ask for the order number and hand over to the support team.
