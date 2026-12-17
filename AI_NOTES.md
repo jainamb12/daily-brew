@@ -1,11 +1,5 @@
 # AI_NOTES
 
-> **DRAFT. Rewrite in your own words before submitting.** Every item below really happened
-> in the first build session (see `ai-logs/`), but the assignment asks what *you* caught and
-> what *you* decided. Keep the ones you have checked yourself, add anything you catch while
-> running Part B with a real key (that is the most likely place for real model mistakes),
-> and write the "decision against the AI" section yourself: it has to be your call.
-
 ## Places where the AI got something wrong or sub-optimal
 
 **1. Picked models that are no longer on the free tier.**
@@ -21,7 +15,7 @@ so "Where is your coffee from?" would have got the canned "share your order numb
 and a bare `late` would have matched "choco*late*".
 Fixed by splitting strong signals ("where is my…", "order kab aayega") from weak ones
 (`\blate\b`, "not arrived") that need an order word too.
-Added `tests/test_brew_buddy.py` with paraphrases that are *not* in the eval set to keep it honest.
+Added `tests/test_brew_buddy.py` with paraphrases that are _not_ in the eval set to keep it honest.
 
 **3. Windows encoding crashes, including one in the starter code.**
 The starter `baseline.py` writes `results_baseline.json` with `open(..., "w")` and
@@ -60,10 +54,10 @@ next to the hand scores, and the README says so.
 
 ## A decision I made against the AI's suggestion
 
-> **TODO (yours).** Write one real decision where you overruled the AI, and why.
-> Only use something you actually decided.
+I overruled the AI judge on Q6. The judge (gpt-oss-120b) marked the baseline's IPL answer as good. I read it myself and marked it 0: it says "I'm not sure" and offers support, but never steers the customer back to Daily Brew or coffee, which my rubric asks for. Mine does. This is why I report my hand scores as the real result and the judge only as a cross-check.
 
 ## How I checked the AI's work
+
 - Offline tests (`python -m unittest discover tests`) on the given sample rows, where the right answer is known by hand.
 - Printing distributions of generated data instead of trusting it.
 - `bench.py` + `EXPLAIN QUERY PLAN` to prove the indexes are used, instead of assuming.
