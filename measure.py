@@ -42,7 +42,8 @@ def hand_scores():
     out = {}
     for r in csv.DictReader(open(path, encoding="utf-8")):
         for key, value in r.items():
-            if key not in ("id", "question", "notes") and value and value.strip() in ("0", "1"):
+            # key None = extra columns from an unquoted comma in the notes; ignore them
+            if key not in (None, "id", "question", "notes") and value and value.strip() in ("0", "1"):
                 out.setdefault(key, {})[int(r["id"])] = int(value)
     return out
 

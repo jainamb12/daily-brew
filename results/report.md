@@ -1,8 +1,8 @@
 | Version | Avg input tokens | Avg output tokens | Est. cost per 1,000 questions (₹) | Avg latency (s) | Avg latency, LLM calls only (s) | LLM calls | Good answers (hand) | Good answers (LLM judge) |
 |---|---|---|---|---|---|---|---|---|
-| Baseline | 1483 | 74 | 47.71 | 1.03 | 1.03 | 15 / 15 | not scored (0/15 marked) | 15 / 15 |
-| Retrieval only (ablation) | 345 | 61 | 13.83 | 0.96 | 0.96 | 15 / 15 | not scored (0/15 marked) | 14 / 15 |
-| Mine | 277 | 52 | 6.86 | 0.73 | 0.92 | 12 / 15 | not scored (0/15 marked) | 15 / 15 |
+| Baseline | 1483 | 74 | 47.71 | 1.03 | 1.03 | 15 / 15 | 14 / 15 | 15 / 15 |
+| Retrieval only (ablation) | 345 | 61 | 13.83 | 0.96 | 0.96 | 15 / 15 | 12 / 15 | 14 / 15 |
+| Mine | 277 | 52 | 6.86 | 0.73 | 0.92 | 12 / 15 | 15 / 15 | 15 / 15 |
 
 Prices used: openai/gpt-oss-120b: $0.33/M in, $0.71/M out, openai/gpt-oss-20b: $0.17/M in, $0.36/M out; 1 USD = ₹88.0.
 

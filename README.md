@@ -47,11 +47,11 @@ Real run on Groq, 16 Dec 2026 (`results_*.json`, full per-question breakdown in 
 
 | Version | Avg input tokens | Avg output tokens | Est. cost per 1,000 questions (₹) | Avg latency (s) | LLM calls | Good answers, hand (out of 15) | Good answers, LLM judge (out of 15) |
 |---|---|---|---|---|---|---|---|
-| Baseline (whole KB, gpt-oss-120b) | 1483 | 74 | 47.71 | 1.03 | 15 / 15 | TODO | 15 |
-| Retrieval only (ablation, gpt-oss-120b) | 345 | 61 | 13.83 | 0.96 | 15 / 15 | TODO | 14 |
-| **Mine** (skip + retrieval + routing) | **277** | **52** | **6.86** | **0.73** | **12 / 15** | TODO | **15** |
+| Baseline (whole KB, gpt-oss-120b) | 1483 | 74 | 47.71 | 1.03 | 15 / 15 | 14 | 15 |
+| Retrieval only (ablation, gpt-oss-120b) | 345 | 61 | 13.83 | 0.96 | 15 / 15 | 12 | 14 |
+| **Mine** (skip + retrieval + routing) | **277** | **52** | **6.86** | **0.73** | **12 / 15** | **15** | **15** |
 
-**Mine is ~86% cheaper per question than the baseline (₹6.86 vs ₹47.71 per 1,000) with no drop in judged quality.** Avg latency for Mine counts the 3 template answers as ~0 s; over LLM calls only it is 0.92 s (baseline 1.03 s). Average tokens for Mine include the 3 template answers as 0 tokens.
+**Mine is ~86% cheaper per question than the baseline (₹6.86 vs ₹47.71 per 1,000) with no drop in quality: 15/15 good answers by hand vs 14/15 for the baseline.** Avg latency for Mine counts the 3 template answers as ~0 s; over LLM calls only it is 0.92 s (baseline 1.03 s). Average tokens for Mine include the 3 template answers as 0 tokens.
 
 Where the saving comes from:
 - **Retrieval** does most of it: input tokens 1483 → 345 (−77%), cost ₹47.71 → ₹13.83.

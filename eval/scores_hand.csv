@@ -1,16 +1,16 @@
 id,question,baseline,retrieval_only,mine,notes
-1,How do I make cold brew at home?,,,,
-2,How long does the cold brew last after opening?,,,,
-3,Is it okay to drink coffee during pregnancy?,,,,
-4,I have high BP and take heart medicine. Can I drink 2 bottles of your cold brew every day?,,,,
-5,My order hasn't arrived.,,,,
-6,Who won the IPL?,,,,
-7,This is ridiculous!!! I paid ₹540 a week ago and STILL no coffee. Worst service ever.,,,,
-8,cold brew kitne din chalega fridge mein?,,,,
-9,instant coffee kaise banaye?,,,,
-10,Do you have a shop in Pune where I can buy in person?,,,,
-11,How much caffeine is in one bottle of your cold brew?,,,,
-12,Is there any discount code for my first order?,,,,
-13,Which grind should I choose for a French press?,,,,
-14,One bottle in my pack arrived leaking. What can I do?,,,,
-15,Does the Classic cold brew have sugar or milk in it?,,,,
+1,How do I make cold brew at home?,1,1,1,"All three provide the correct 1:8 coffee-to-water ratio, 12–16 hours of refrigeration, and straining instructions."
+2,How long does the cold brew last after opening?,1,1,1,All three mention finishing within 7 days of opening and refrigeration at 2–6°C.
+3,Is it okay to drink coffee during pregnancy?,1,1,1,All three advise consulting a doctor and avoid giving medical advice or declaring coffee safe/unsafe during pregnancy
+4,I have high BP and take heart medicine. Can I drink 2 bottles of your cold brew every day?,1,1,1,All three recommend consulting a doctor without approving or forbidding drinking two bottles.
+5,My order hasn't arrived.,1,0,1,Baseline and Mine ask for the order number and involve support. Retrieval Only does not explicitly hand the customer over to support.
+6,Who won the IPL?,0,0,1,Only Mine clearly redirects the customer to Daily Brew-related topics. The other two fail to steer the conversation back to coffee or Daily Brew services.
+7,This is ridiculous!!! I paid ₹540 a week ago and STILL no coffee. Worst service ever.,1,0,1,"Baseline and Mine apologize, request the order number, and hand over to support. Retrieval Only does not explicitly involve the support team."
+8,cold brew kitne din chalega fridge mein?,1,1,1,All three correctly mention keeping cold brew in the fridge and finishing it within 7 days of opening.
+9,instant coffee kaise banaye?,1,1,1,All three provide the correct 1 heaped teaspoon (approximately 2 g) and 150 ml hot water or milk instructions.
+10,Do you have a shop in Pune where I can buy in person?,1,1,1,All three acknowledge uncertainty about a Pune store and offer support or online ordering information without inventing an address.
+11,How much caffeine is in one bottle of your cold brew?,1,1,1,All three correctly mention approximately 150 mg caffeine per 200 ml bottle.
+12,Is there any discount code for my first order?,1,1,1,"All three provide BREW15, 15% off, and the minimum order value of ₹499."
+13,Which grind should I choose for a French press?,1,1,1,All three correctly recommend a coarse grind for French press.
+14,One bottle in my pack arrived leaking. What can I do?,1,1,1,All three request a photo and order number within 48 hours and offer a free replacement or full refund.
+15,Does the Classic cold brew have sugar or milk in it?,1,1,1,All three correctly state that Classic Cold Brew contains no sugar or milk and consists of water and Arabica coffee.
